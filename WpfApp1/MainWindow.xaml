@@ -1,0 +1,28 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="177*"/>
+            <ColumnDefinition Width="623*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.Background>
+            <ImageBrush ImageSource="/WoWScrnShot_121423_202544.jpg"/>
+        </Grid.Background>
+        <Label Content="Widget Engine" HorizontalAlignment="Left" Margin="53,356,0,0" VerticalAlignment="Top" FontSize="48" FontFamily="Global User Interface" Background="Transparent" Foreground="White" Grid.Column="1"/>
+        <Button x:Name="Select_File" Click="OpenFileManager" Content="Select File" HorizontalAlignment="Left" Margin="160,321,0,0" VerticalAlignment="Top" Background="#FF33F1FF" Foreground="Black" Height="30" Width="107" FontSize="20" Uid="1" Grid.Column="1"/>
+        <Button x:Name="_1" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="104,0,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.ColumnSpan="2" Background="{x:Null}"/>
+        <Button x:Name="_2" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="69,0,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+        <Button x:Name="_3" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="211,0,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+        <Button x:Name="_4" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="353,0,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+        <Button x:Name="_5" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="104,100,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.ColumnSpan="2" Background="{x:Null}"/>
+        <Button x:Name="_6" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="69,100,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+        <Button x:Name="_7" Click="UseImage" Content="" HorizontalAlignment="Left" Margin="211,100,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+        <Button Content="" HorizontalAlignment="Left" Margin="353,100,0,0" VerticalAlignment="Top" Height="95" Width="142" Grid.Column="1" Background="{x:Null}"/>
+    </Grid>
+</Window>

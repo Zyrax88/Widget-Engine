@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|c:\\users\\dlove\\source\\repos\\wpfapp1\\wpfapp1\\wpfapp1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\wpfapp1.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|c:\\users\\dlove\\source\\repos\\wpfapp1\\wpfapp1\\widget.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\widget.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|c:\\users\\dlove\\source\\repos\\wpfapp1\\wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|c:\\users\\dlove\\source\\repos\\wpfapp1\\wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|c:\\users\\dlove\\source\\repos\\wpfapp1\\wpfapp1\\widget.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1FF3D9ED-6344-4BA3-A414-8C34E5529A77}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\widget.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Widget.xaml",
+              "DocumentMoniker": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\Widget.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Widget.xaml",
+              "ToolTip": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\Widget.xaml",
+              "RelativeToolTip": "WpfApp1\\Widget.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-28T20:19:15.768Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WpfApp1",
+              "DocumentMoniker": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\WpfApp1.csproj",
+              "RelativeDocumentMoniker": "WpfApp1\\WpfApp1.csproj",
+              "ToolTip": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\WpfApp1.csproj",
+              "RelativeToolTip": "WpfApp1\\WpfApp1.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-29T00:25:34.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Widget.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\Widget.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Widget.xaml.cs",
+              "ToolTip": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\Widget.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Widget.xaml.cs",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAkwK8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T20:20:08.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwBkAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T20:15:50.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\dlove\\source\\repos\\WpfApp1\\WpfApp1\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-28T20:15:45.783Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
